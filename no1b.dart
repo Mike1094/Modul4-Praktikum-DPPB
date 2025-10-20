@@ -1,0 +1,37 @@
+class Kendaraan {
+  void jalan() {
+    print("Kendaraan sedang berjalan");
+  }
+}
+
+class Motor extends Kendaraan {
+  @override
+  void jalan() {
+    print("Motor melaju di jalan raya");
+  }
+
+  void bunyiMesin() {
+    print("Motor berbunyi: Brummm!");
+  }
+}
+
+class Pesawat extends Kendaraan {
+  @override
+  void jalan() {
+    print("Pesawat melaju untuk bersiap lepas landas");
+  }
+
+  void terbang() {
+    print("Pesawat terbang di udara");
+  }
+}
+
+void main() {
+  var motor = Motor();
+  motor.jalan();
+  motor.bunyiMesin();
+  print("---------------------");
+  var pesawat = Pesawat();
+  pesawat.jalan();
+  pesawat.terbang();
+}
